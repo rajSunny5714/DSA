@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Leetcode2086 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Hamsters represent H and food represent ."); //example input: H..H , ..HH , .HH. etc
+        System.out.println("Enter Hamsters represent H and food represent .:"); //input example: H..H , .HHH. , .H.H. etc
         String str = sc.nextLine();
         System.out.print("Output: "+minimumBuckets(str));
     }
