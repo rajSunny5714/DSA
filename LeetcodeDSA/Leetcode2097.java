@@ -5,6 +5,7 @@ import java.util.*;
 public class Leetcode2097 {
     static Map<Integer, Stack<Integer>> graph = new HashMap<>();
     static List<int[]> res = new ArrayList<>();
+
     public static int[][] validArrangement(int[][] pairs) {
         graph.clear();
         res.clear();
@@ -31,7 +32,6 @@ public class Leetcode2097 {
         for(int i=0; i<res.size(); i++) {
             ans[i] = res.get(res.size() - 1 - i);
         }
-
         return ans;
     }
     public static void dfs(int node) {
@@ -44,9 +44,7 @@ public class Leetcode2097 {
         }
     }
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
-
         System.out.print("Enter number of pairs: ");
         int n = sc.nextInt();
 
@@ -58,7 +56,6 @@ public class Leetcode2097 {
             pairs[i][1] = sc.nextInt();
         }
         System.out.println("\nInput Pairs:");
-
         for(int[] pair : pairs) {
             System.out.println(Arrays.toString(pair));
         }
