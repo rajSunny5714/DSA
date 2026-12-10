@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class Leetcode2295 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter number of elements:");
+        System.out.print("Enter number of elements: ");
         int n = sc.nextInt();
 
         int[] nums = new int[n];
@@ -15,18 +15,18 @@ public class Leetcode2295 {
             nums[i] = sc.nextInt();
         }
 
-        System.out.println("Enter number of operations:");
+        System.out.print("Enter number of operations: ");
         int m = sc.nextInt();
 
         int[][] operations = new int[m][2];
-        System.out.println("Enter operations (oldValue newValue):");
+        System.out.println("Enter operations (oldValue & newValue):");
         for(int i=0; i<m; i++) {
             operations[i][0] = sc.nextInt();
             operations[i][1] = sc.nextInt();
         }
 
         int[] result = arrayChange(nums, operations);
-        System.out.println("Array after applying operations:");
+        System.out.println("Array Elements After Replacement:");
         for(int i=0; i<result.length; i++) {
             System.out.print(result[i]+" ");
         }
