@@ -49,6 +49,7 @@ public class Leetcode2295 {
 }
 
 //            Example
+
 //Input:
 //    Enter number of elements: 2
 //    Enter array elements:
