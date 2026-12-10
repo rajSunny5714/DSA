@@ -47,3 +47,18 @@ public class Leetcode2295 {
         return nums;
     }
 }
+
+//            Example
+//Input:
+//    Enter number of elements: 2
+//    Enter array elements:
+//    1 2
+//    Enter number of operations: 3
+//    Enter operations (oldValue & newValue):
+//    1 3
+//    2 1
+//    3 2
+
+//Output:
+//    Array Elements After Replacement:
+//    2 1
