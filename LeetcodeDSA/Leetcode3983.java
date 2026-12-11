@@ -9,7 +9,6 @@ public class Leetcode3983 {
         String s = sc.nextLine();
         System.out.println("Enter any other string:");
         String t = sc.nextLine();
-
         System.out.println("Output: "+canMakeSubsequence(s,t));
     }
     public static boolean canMakeSubsequence(String s, String t) {
@@ -21,16 +20,17 @@ public class Leetcode3983 {
         for(int i=0; i<n; i++) {
             while(j<m && t.charAt(j)!= s.charAt(i))
                 j++;
-            if(j == m) {
+            if(j==m) {
                 for(int k=i+1; k<=n; k++)
                     pre[k] = m;
                 break;
             }
-            pre[i + 1] = j++;
+            pre[i+1] = j++;
         }
-        if(pre[n] != m)
+        if(pre[n] != m) {
             return true;
-        int[] suf = new int[n + 1];
+        }
+        int[] suf = new int[n+1];
         suf[n] = m;
         j = m-1;
         for(int i=n-1; i>=0; i--) {
