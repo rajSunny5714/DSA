@@ -9,7 +9,6 @@ public class Leetcode118 {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter number of rows: ");
         int n = sc.nextInt();
-
         System.out.print("Output: "+generate(n));
     }
     public static List<List<Integer>> generate(int numRows) {
@@ -17,10 +16,12 @@ public class Leetcode118 {
         for(int i=0; i<numRows; i++) {
             List<Integer> row = new ArrayList<>();
             for(int j=0; j<=i; j++) {
-                if(j==0 || j==i)
+                if(j==0 || j==i) {
                     row.add(1);
-                else
+                }
+                else {
                     row.add(result.get(i - 1).get(j - 1) + result.get(i - 1).get(j));
+                }
             }
             result.add(row);
         }
