@@ -35,7 +35,8 @@ public class Leetcode374 extends GuessGame {
         pick = sc.nextInt();
 
         Leetcode374 obj = new Leetcode374();
-        System.out.println("Output: " + obj.guessNumber(n));
+        int res = obj.guessNumber(n);
+        System.out.println("Output: "+res);
     }
     public int guessNumber(int n) {
         int l = 1;
