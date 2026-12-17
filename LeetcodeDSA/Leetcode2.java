@@ -64,8 +64,10 @@ public class Leetcode2 {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter size of 1st ListNode: ");
         int s1 = sc.nextInt();
+
         System.out.print("Enter size of 2nd ListNode: ");
         int s2 = sc.nextInt();
+
         int[] l1 = new int[s1];
         int[] l2 = new int[s2];
         System.out.println("Enter the node of l1 and l2 respectively:");
