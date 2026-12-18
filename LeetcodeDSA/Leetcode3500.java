@@ -6,18 +6,23 @@ import java.util.Arrays;
 public class Leetcode3500 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int s1 = sc.nextInt();
-        int s2 = sc.nextInt();
+        System.out.println("Please note both array have the same size:");
+        System.out.println("Enter the size of the array:");
+        int s = sc.nextInt();
 
-        int[] arr1 = new int[s1];
-        for(int i=0; i<s1; i++) {
+        int[] arr1 = new int[s];
+        System.out.println("Enter the elements of the 1st array:");
+        for(int i=0; i<s; i++) {
             arr1[i] = sc.nextInt();
         }
-        int[] arr2 = new int[s2];
-        for(int j=0; j<s2; j++) {
+        int[] arr2 = new int[s];
+        System.out.println("Enter the elements of the 2nd array:");
+        for(int j=0; j<s; j++) {
             arr2[j] = sc.nextInt();
         }
+        System.out.println("Enter the value of K:");
         int k = sc.nextInt();
+
         int res = (int) minimumCost(arr1, arr2, k);
         System.out.println("Output: "+res);
     }
