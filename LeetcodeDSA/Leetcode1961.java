@@ -5,7 +5,10 @@ import java.util.Scanner;
 public class Leetcode1961 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter string: ");
         String str = sc.nextLine();
+
+        System.out.print("Enter number of words: ");
         int s = sc.nextInt();
         sc.nextLine();
 
@@ -31,13 +34,3 @@ public class Leetcode1961 {
         return false;
     }
 }
-
-
-//iloveleetcode
-//        4
-//        i love leetcode apples
-
-
-//iloveleetcode
-//        4
-//        apples i love leetcode
