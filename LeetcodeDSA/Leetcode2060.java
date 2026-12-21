@@ -58,8 +58,10 @@ public class Leetcode2060 {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter 1st string:");
         String str1 = sc.nextLine();
+
         System.out.println("Enter 2nd String:");
         String str2 = sc.nextLine();
+
         boolean res = possiblyEquals(str1, str2);
         System.out.print("Output: "+res);
     }
