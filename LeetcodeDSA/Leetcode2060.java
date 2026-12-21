@@ -56,6 +56,7 @@ public class Leetcode2060 {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
         System.out.println("Enter 1st string:");
         String str1 = sc.nextLine();
 
