@@ -6,10 +6,10 @@ import java.util.Scanner;
 public class Leetcode3545 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter the String:");
+        System.out.print("Enter the String: ");
         String str = sc.nextLine();
 
-        System.out.println("Enter the value of the K:");
+        System.out.print("Enter the value of the K: ");
         int k = sc.nextInt();
 
         int result = minDeletion(str, k);
