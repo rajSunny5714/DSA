@@ -6,9 +6,11 @@ import java.util.Scanner;
 public class Leetcode2262 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter any String: ");
         String str = sc.nextLine();
+
         long res = appealSum(str);
-        System.out.println(res);
+        System.out.print("Output: "+res);
     }
     public static long appealSum(String s) {
         int n = s.length();
