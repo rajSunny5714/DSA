@@ -37,12 +37,13 @@ public class Leetcode672 {
         }
         return set.size();
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of n: ");
         int n = sc.nextInt();
+        System.out.print("Enter the number of presses: ");
         int p = sc.nextInt();
         int result = flipLights(n, p);
-        System.out.print(result);
+        System.out.print("Output: "+result);
     }
 }
