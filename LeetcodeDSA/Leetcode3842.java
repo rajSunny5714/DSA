@@ -7,13 +7,15 @@ import java.util.Scanner;
 public class Leetcode3842 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the size of the array: ");
         int n = sc.nextInt();
         List<Integer> arr = new ArrayList<>();
+        System.out.println("Enter the elements:");
         for(int i=0; i<n; i++) {
             arr.add(sc.nextInt());
         }
         List<Integer> result = toggleLightBulbs(arr);
-        System.out.println(result);
+        System.out.print("Output: "+result);
     }
     public static List<Integer> toggleLightBulbs(List<Integer> bulbs) {
         boolean[] arr = new boolean[101];
