@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class Leetcode3530 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter number of nodes (edge and score): ");
+        System.out.print("Enter number of nodes (edges and score): ");
         int n = sc.nextInt();
         System.out.print("Enter number of edges: ");
         int m = sc.nextInt();
