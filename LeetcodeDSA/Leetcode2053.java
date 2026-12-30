@@ -5,13 +5,17 @@ import java.util.Scanner;
 public class Leetcode2053 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the size of the string: ");
         int n = sc.nextInt();
         String[] str = new String[n];
+        System.out.println("Enter string elements:");
         for(int i=0; i<n; i++) {
             str[i] = sc.next();
         }
+        System.out.print("Enter the target value: ");
         int t = sc.nextInt();
-        System.out.println(kthDistinct(str, t));
+        String result = kthDistinct(str, t);
+        System.out.println("Output: "+result);
     }
     public static String kthDistinct(String[] arr, int k) {
         for(int i=0; i<arr.length; i++) {
