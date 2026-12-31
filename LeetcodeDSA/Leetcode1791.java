@@ -1,0 +1,32 @@
+package LeetcodeDSA;
+
+import java.util.Scanner;
+
+public class Leetcode1791 {
+    public static int findCenter(int[][] edges) {
+        int n = edges.length+1;
+        int[] arr = new int[n+1];
+        for(int i=0; i<edges.length; i++) {
+            arr[edges[i][0]]++;
+            arr[edges[i][1]]++;
+        }
+        for(int i=1; i<=n; i++) {
+            if(arr[i] == n-1) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[][] edges = new int[n-1][2];
+
+        for(int i=0 ; i<n-1; i++) {
+            edges[i][0] = sc.nextInt();
+            edges[i][1] = sc.nextInt();
+        }
+        System.out.println(findCenter(edges));
+    }
+}
