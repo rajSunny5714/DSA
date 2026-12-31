@@ -7,7 +7,6 @@ public class Leetcode36 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         char[][] board = new char[9][9];
-
         System.out.println("Enter Sudoku Board (9 x 9):");
         System.out.println("Enter '.' for empty cells.");
         for(int i = 0; i < 9; i++) {
@@ -17,9 +16,9 @@ public class Leetcode36 {
         }
         boolean result = isValidSudoku(board);
         if(result) {
-            System.out.println("Valid Sudoku Board");
+            System.out.println(result+"Valid Sudoku Board");
         } else {
-            System.out.println("Invalid Sudoku Board");
+            System.out.println(result+"Invalid Sudoku Board");
         }
     }
     public static boolean isValidSudoku(char[][] board) {
