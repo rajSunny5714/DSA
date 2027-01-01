@@ -5,10 +5,12 @@ import java.util.Scanner;
 public class Leetcode_278 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of n: ");
         int n = sc.nextInt();
+        System.out.print("Enter the bad value: ");
         int badVersion = sc.nextInt();
         int result = firstBadVersion(n, badVersion);
-        System.out.print(result);
+        System.out.print("Output: "+result);
     }
     public static int firstBadVersion(int n, int badVersion) {
         int low = 1;
