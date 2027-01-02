@@ -20,11 +20,11 @@ public class Leetocode_1796 {
         }
         return secondLargest;
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.println("Enter String with digit:");
         String str = sc.nextLine();
         int result = secondHighest(str);
-        System.out.println(result);
+        System.out.println("Output: "+result);
     }
 }
